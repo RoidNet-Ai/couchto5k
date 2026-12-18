@@ -4,7 +4,7 @@ Nine-week run-walk plan from nothing to five kilometres: three sessions a week, 
 
 - Package: `com.roidnet.couchto5k`
 - Name: Couch to 5K Plan / خطة من الأريكة إلى خمسة كيلومترات
-- Content: 30 guide entries in English and Arabic, 5 sections, 9 programme weeks, 5 log fields.
+- Content: 50 guide entries in English and Arabic, 10 sections, 9 programme weeks, 5 log fields.
 - Languages: English and Arabic, full RTL, Latin digits.
 - Storage: on device only (shared_preferences). No account, no network calls, no analytics, no ads.
 
