@@ -1,0 +1,66 @@
+# Store copy: Couch to 5K Plan
+
+Copy is final for both stores. Nothing here is uploaded: the repo only holds the text.
+
+## English
+
+- App name (16 chars): Couch to 5K Plan
+- Subtitle / short description (67 chars): Nine weeks, three runs a week, with pace, form and injury guidance.
+- Keywords: couch to 5k, c25k, running for beginners, 5k training plan, start running
+
+Full description:
+
+Couch to 5K Plan is a nine-week run-walk programme that starts with more walking than running and ends with thirty minutes of continuous jogging.
+
+The structure is the method: three sessions a week, walk breaks throughout until week seven, and a five-minute warm-up walk before every session. If a week is too hard, you repeat it. The calendar is not the coach.
+
+The pace section fixes the mistake beginners make: run at talking pace, shorten the stride, look ahead, breathe out fully. It also explains side stitches and why the first five minutes are always the worst.
+
+The body section is honest about shin pain, outside knee pain, shoes, stretching and the difference between soreness and pain that makes you limp.
+
+The safety section covers roads, heat, cold, ice and telling someone the route. The last section is what to do after week nine, because the commonest mistake is stopping entirely once the plan ends.
+
+Log minutes run, distance, effort and pain. The record shows a bad month is a bad month, not the end of the habit.
+
+Works offline. No account, no cloud, no analytics, no ads. English and Arabic with full right-to-left layout.
+
+This is a general training plan and a record, not a medical device.
+
+## Arabic
+
+- App name (33 chars): خطة من الأريكة إلى خمسة كيلومترات
+- Subtitle / short description (68 chars): تسعة أسابيع وثلاثة تمارين أسبوعياً مع إرشاد السرعة والشكل والإصابات.
+- Keywords: من الأريكة إلى 5 كيلومتر, خطة جري للمبتدئين, تمارين جري, بدء الجري, برنامج 5 كيلومتر
+
+Full description:
+
+خطة من الأريكة إلى خمسة كيلومترات برنامج تسعة أسابيع من الجري والمشي يبدأ بمشي أكثر من الجري وينتهي بثلاثين دقيقة جري متواصل.
+
+البنية هي الطريقة: ثلاثة تمارين أسبوعياً وفترات مشي حتى الأسبوع السابع ومشي إحماء خمس دقائق قبل كل جلسة. وإن كان الأسبوع صعباً تعيده. التقويم ليس المدرب.
+
+قسم السرعة يصلح خطأ المبتدئين: اجرِ بسرعة الكلام وقصّر الخطوة وانظر إلى الأمام وأخرج النفس كاملاً. ويشرح الوخز الجانبي ولماذا الدقائق الخمس الأولى هي الأصعب.
+
+وقسم الجسم صريح بشأن ألم الساق وألم الركبة الخارجي والأحذية والتمدد والفرق بين الوجع والألم الذي يعرّجك.
+
+وقسم السلامة يغطي الطرق والحر والبرد والجليد وإخبار أحد بالمسار. والقسم الأخير ما تفعله بعد الأسبوع التاسع لأن أشهر خطأ هو التوقف تماماً بعد نهاية الخطة.
+
+سجّل دقائق الجري والمسافة والجهد والألم. والسجل يُظهر أن الشهر السيئ شهر سيئ لا نهاية العادة.
+
+يعمل دون إنترنت. لا حساب ولا سحابة ولا تحليلات ولا إعلانات. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+
+هذه خطة تدريب عامة وسجل وليست جهازاً طبياً.
+
+## Screenshot plan (phone, 8 shots per language)
+
+- The nine-week plan with progress
+- A week card with the three sessions spelled out
+- The pace and breathing section
+- The body section, pain versus soreness
+- The log with minutes and effort filled
+- The training record ready to copy
+- Red flags screen
+- Settings with the language switch
+
+## Store declarations
+
+Health declaration: general training plan and record, no individual medical advice. Data safety: all data on device. Ads: none. Privacy policy required before upload.
