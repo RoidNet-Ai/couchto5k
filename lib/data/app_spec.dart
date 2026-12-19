@@ -285,7 +285,7 @@ const AppSpec spec = AppSpec(
           titleEn: 'Get fitted, do not guess your size',
           titleAr: 'قِس الحذاء ولا تخمّن مقاسك',
           bodyEn: 'Feet swell and spread when you run. A shop that watches you walk and measures both feet beats any online recommendation, and it is the one purchase worth making before week one.',
-          bodyAr: 'القدم تتورم وتتسع عند الجري. متجر يراقب مشيتك ويقيس القدمين أفضل من أي توصية على الإنترنت، وهو الشراء الوحيد الذي يستحق قبل الأسبوع الأول.',
+          bodyAr: 'القدمان تتورمان وتتسعان عند الجري. متجر يراقب مشيتك ويقيس القدمين أفضل من أي توصية على الإنترنت، وهو الشراء الوحيد الذي يستحق قبل الأسبوع الأول.',
           source: Source('NHS: running shoes', 'https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/'),
         ),
         Item(
@@ -410,7 +410,7 @@ const AppSpec spec = AppSpec(
           titleEn: 'Do not lift heavy in the last week',
           titleAr: 'لا ترفع ثقيلاً في الأسبوع الأخير',
           bodyEn: 'Keep strength work light in the days before a first 5K. Sore legs on the start line are a self-inflicted problem.',
-          bodyAr: 'أبقِ تمارين القوة خفيفة في الأيام التي تسبق أول 5 كم. ساقان متعبتان على خط البداية مشكلة صنعتها بنفسك.',
+          bodyAr: 'أبقِ تمارين القوة خفيفة في الأيام التي تسبق أول خمسة كيلومترات. ساقان متعبتان على خط البداية مشكلة صنعتها بنفسك.',
           source: Source('NHS: strength and flexibility exercises', 'https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/'),
         ),
         Item(
@@ -425,7 +425,7 @@ const AppSpec spec = AppSpec(
     Section(
       id: 'firstrace',
       titleEn: 'The first 5K',
-      titleAr: 'أول 5 كم',
+      titleAr: 'أول خمسة كيلومترات',
       subtitleEn: '',
       subtitleAr: '',
       items: [
@@ -454,7 +454,7 @@ const AppSpec spec = AppSpec(
           titleEn: 'Finish, then stop running for two days',
           titleAr: 'أنهِ ثم توقف عن الجري يومين',
           bodyEn: 'The day after a first 5K the legs are more tired than they feel. Two easy days, then a short walk-run, then back to normal.',
-          bodyAr: 'في اليوم التالي لأول 5 كم تكون الساقان أتعب مما تشعر. يومان خفيفان ثم مشي وجري قصير ثم عودة للطبيعي.',
+          bodyAr: 'في اليوم التالي لأول خمسة كيلومترات تكون الساقان أتعب مما تشعر. يومان خفيفان ثم مشي وجري قصير ثم عودة للطبيعي.',
           source: Source('NHS: Couch to 5K', 'https://www.nhs.uk/live-well/exercise/couch-to-5k-week-by-week/'),
         ),
       ],
@@ -463,7 +463,7 @@ const AppSpec spec = AppSpec(
   weeks: [
     Week(
       titleEn: 'Week 1: sixty seconds at a time',
-      titleAr: 'الأسبوع 1: ستون ثانية كل مرة',
+      titleAr: 'الأسبوع الأول: ستون ثانية كل مرة',
       steps: [
         PlanStep('Session A: run 60 seconds, walk 90, repeat eight times', 'الجلسة أ: اجرِ 60 ثانية وامشِ 90 وكرر ثماني مرات'),
         PlanStep('Session B: the same, slower', 'الجلسة ب: نفس الشيء وأبطأ'),
@@ -472,7 +472,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 2: ninety seconds',
-      titleAr: 'الأسبوع 2: تسعون ثانية',
+      titleAr: 'الأسبوع الثاني: تسعون ثانية',
       steps: [
         PlanStep('Run 90 seconds, walk 2 minutes, six times', 'اجرِ 90 ثانية وامشِ دقيقتين ست مرات'),
         PlanStep('Keep the pace conversational', 'أبقِ السرعة في حدود الحديث'),
@@ -481,7 +481,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 3: two blocks',
-      titleAr: 'الأسبوع 3: كتلتان',
+      titleAr: 'الأسبوع الثالث: كتلتان',
       steps: [
         PlanStep('Two repeats of 90 seconds and 3 minutes', 'تكراران من 90 ثانية و3 دقائق'),
         PlanStep('Walk 3 minutes between blocks', 'امشِ 3 دقائق بين الكتلتين'),
@@ -490,16 +490,16 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 4: five minutes',
-      titleAr: 'الأسبوع 4: خمس دقائق',
+      titleAr: 'الأسبوع الرابع: خمس دقائق',
       steps: [
-        PlanStep('Run 3, walk 90, run 5, walk 2.5, run 3, walk 90, run 5', 'اجرِ 3 وامشِ 90 واجرِ 5 وامشِ 2.5 واجرِ 3 وامشِ 90 واجرِ 5'),
-        PlanStep('If it is too hard, repeat week 3', 'إن كان صعباً أعد الأسبوع 3'),
+        PlanStep('Run 3, walk 90, run 5, walk 2.5, run 3, walk 90, run 5', 'اجرِ 3 وامشِ 90 واجرِ 5 وامشِ دقيقتين ونصفاً واجرِ 3 وامشِ 90 واجرِ 5'),
+        PlanStep('If it is too hard, repeat week 3', 'إن كان صعباً أعد الأسبوع الثالث'),
         PlanStep('Check the shoes', 'افحص الحذاء'),
       ],
     ),
     Week(
       titleEn: 'Week 5: eight minutes',
-      titleAr: 'الأسبوع 5: ثماني دقائق',
+      titleAr: 'الأسبوع الخامس: ثماني دقائق',
       steps: [
         PlanStep('Three runs of 5, 8 and 8 minutes with walks', 'ثلاثة تمارين 5 و8 و8 دقائق مع مشي'),
         PlanStep('One session without intervals by the end', 'جلسة بلا فترات في نهاية الأسبوع'),
@@ -508,7 +508,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 6: ten minutes twice',
-      titleAr: 'الأسبوع 6: عشر دقائق مرتين',
+      titleAr: 'الأسبوع السادس: عشر دقائق مرتين',
       steps: [
         PlanStep('Run 10, walk 3, run 10', 'اجرِ 10 وامشِ 3 واجرِ 10'),
         PlanStep('Add one longer walk on a rest day', 'أضف مشياً أطول في يوم راحة'),
@@ -517,7 +517,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 7: fifteen minutes',
-      titleAr: 'الأسبوع 7: خمس عشرة دقيقة',
+      titleAr: 'الأسبوع السابع: خمس عشرة دقيقة',
       steps: [
         PlanStep('Run 15 minutes continuously', 'اجرِ 15 دقيقة متواصلة'),
         PlanStep('Three sessions, same pace', 'ثلاث جلسات بالسرعة نفسها'),
@@ -526,7 +526,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 8: twenty minutes',
-      titleAr: 'الأسبوع 8: عشرون دقيقة',
+      titleAr: 'الأسبوع الثامن: عشرون دقيقة',
       steps: [
         PlanStep('Run 20 minutes continuously', 'اجرِ 20 دقيقة متواصلة'),
         PlanStep('One strength session for the hips', 'جلسة قوة واحدة للورك'),
@@ -535,7 +535,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 9: thirty minutes',
-      titleAr: 'الأسبوع 9: ثلاثون دقيقة',
+      titleAr: 'الأسبوع التاسع: ثلاثون دقيقة',
       steps: [
         PlanStep('Run 30 minutes continuously, three times', 'اجرِ 30 دقيقة متواصلة ثلاث مرات'),
         PlanStep('Read the training record', 'اقرأ سجل التدريب'),

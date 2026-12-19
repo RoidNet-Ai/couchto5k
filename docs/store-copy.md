@@ -30,7 +30,7 @@ This is a general training plan and a record, not a medical device.
 
 - App name (33 chars): خطة من الأريكة إلى خمسة كيلومترات
 - Subtitle / short description (68 chars): تسعة أسابيع وثلاثة تمارين أسبوعياً مع إرشاد السرعة والشكل والإصابات.
-- Keywords: من الأريكة إلى 5 كيلومتر, خطة جري للمبتدئين, تمارين جري, بدء الجري, برنامج 5 كيلومتر
+- Keywords: من الأريكة إلى خمسة كيلومترات, خطة جري للمبتدئين, تمارين جري, بدء الجري, برنامج خمسة كيلومترات
 
 Full description:
 
