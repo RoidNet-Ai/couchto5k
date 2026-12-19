@@ -5,7 +5,8 @@ Copy is final for both stores. Nothing here is uploaded: the repo only holds the
 ## English
 
 - App name (16 chars): Couch to 5K Plan
-- Subtitle / short description (67 chars): Nine weeks, three runs a week, with pace, form and injury guidance.
+- App Store subtitle (29 chars): Nine weeks to five kilometres
+- Play short description (67 chars): Nine weeks, three runs a week, with pace, form and injury guidance.
 - Keywords: couch to 5k, c25k, running for beginners, 5k training plan, start running
 
 Full description:
@@ -22,14 +23,15 @@ The safety section covers roads, heat, cold, ice and telling someone the route. 
 
 Log minutes run, distance, effort and pain. The record shows a bad month is a bad month, not the end of the habit.
 
-Works offline. No account and no cloud: your entries stay on the phone. The free version shows one non-personalised banner ad, and Pro removes it. English and Arabic with full right-to-left layout.
+Works offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.
 
 This is a general training plan and a record, not a medical device.
 
 ## Arabic
 
-- App name (33 chars): خطة من الأريكة إلى خمسة كيلومترات
-- Subtitle / short description (68 chars): تسعة أسابيع وثلاثة تمارين أسبوعياً مع إرشاد السرعة والشكل والإصابات.
+- App name (22 chars): من الأريكة إلى خمسة كم
+- App Store subtitle (23 chars): تسعة أسابيع إلى خمسة كم
+- Play short description (68 chars): تسعة أسابيع وثلاثة تمارين أسبوعياً مع إرشاد السرعة والشكل والإصابات.
 - Keywords: من الأريكة إلى خمسة كيلومترات, خطة جري للمبتدئين, تمارين جري, بدء الجري, برنامج خمسة كيلومترات
 
 Full description:
@@ -46,7 +48,7 @@ Full description:
 
 سجّل دقائق الجري والمسافة والجهد والألم. والسجل يُظهر أن الشهر السيئ شهر سيئ لا نهاية العادة.
 
-يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. النسخة المجانية تعرض إعلاناً واحداً غير مخصص، وبرو تزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
 
 هذه خطة تدريب عامة وسجل وليست جهازاً طبياً.
 
