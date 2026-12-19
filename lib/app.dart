@@ -23,10 +23,10 @@ class AppRoot extends StatelessWidget {
           theme: buildTheme(spec),
           locale: locale,
           supportedLocales: const [Locale('en'), Locale('ar')],
-          localizationsDelegates: const [
-            GlobalMaterialLocalizations.delegate,
-            DefaultWidgetsLocalizations.delegate,
-          ],
+          // The plural delegates list carries material, widgets and cupertino.
+          // The singular pair threw on the Arabic boot and still drew, so no
+          // capture or test ever showed it.
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
           builder: (context, child) {
             return Directionality(
               textDirection:
