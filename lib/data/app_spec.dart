@@ -14,6 +14,7 @@ const AppSpec spec = AppSpec(
   introAr: 'خطة جري ومشي تبدأ بمشي أكثر من الجري وتنتهي بثلاثين دقيقة جري متواصل. ثلاثة تمارين أسبوعياً وأيام راحة بينها وإذن بإعادة أي أسبوع.',
   hasSignature: true,
   hasSound: false,
+  hasMedicines: false,
   signatureTitleEn: 'The run, counted for you',
   signatureTitleAr: 'الجري، معدود لك',
   reportTitleEn: 'Training record',
