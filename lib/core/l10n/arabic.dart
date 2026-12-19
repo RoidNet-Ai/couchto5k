@@ -39,3 +39,25 @@ String countWithUnit(
 }
 
 String _digits(int n) => n.toString();
+
+/// Arabic ordinals for weeks and steps: الأسبوع الثالث, not الأسبوع 3. A number
+/// dropped into an Arabic phrase reads as a placeholder, and the weeks are the
+/// spine of every programme in these apps.
+String arOrdinal(int n) {
+  const words = [
+    'الأول',
+    'الثاني',
+    'الثالث',
+    'الرابع',
+    'الخامس',
+    'السادس',
+    'السابع',
+    'الثامن',
+    'التاسع',
+    'العاشر',
+    'الحادي عشر',
+    'الثاني عشر',
+  ];
+  if (n >= 1 && n <= words.length) return words[n - 1];
+  return arCount(n, one: 'واحد', two: 'اثنان', few: 'أيام', many: 'يومًا');
+}

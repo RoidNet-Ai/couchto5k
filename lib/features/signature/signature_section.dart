@@ -157,12 +157,17 @@ class _SignatureSectionState extends State<SignatureSection> {
           style: Theme.of(context).textTheme.bodySmall,
         ),
         const SizedBox(height: 8),
+        Text(
+          lang == 'ar' ? 'الأسبوع' : 'Week',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+        const SizedBox(height: 4),
         Wrap(
           spacing: 6,
           children: [
             for (var i = 0; i < _plan.length; i++)
               ChoiceChip(
-                label: Text('${lang == 'ar' ? 'أ' : 'W'}${lat(i + 1)}'),
+                label: Text(lat(i + 1)),
                 selected: _week == i,
                 onSelected: (_) => setState(() {
                   _week = i;

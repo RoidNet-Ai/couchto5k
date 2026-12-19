@@ -23,6 +23,13 @@ void main() {
     expect(day(100), '100 يومًا');
   });
 
+  test('Arabic ordinals are words, not digits', () {
+    expect(arOrdinal(1), 'الأول');
+    expect(arOrdinal(3), 'الثالث');
+    expect(arOrdinal(10), 'العاشر');
+    expect(arOrdinal(12), 'الثاني عشر');
+  });
+
   test('English counts only need a singular and a plural', () {
     String day(int n) => countWithUnit(
           n,

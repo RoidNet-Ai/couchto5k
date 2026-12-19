@@ -2,6 +2,8 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/l10n/arabic.dart';
+
 /// One exercise inside a guided session: what it is called, the dose, the one
 /// cue that keeps it safe, and how long the person spends on it.
 class SessionStep {
@@ -127,9 +129,14 @@ class _SessionPlayerState extends State<SessionPlayer> {
 
   String _doseWithTime(bool ar) {
     final seconds = _step.seconds;
+    final minutes = seconds ~/ 60;
     final time = seconds >= 60
-        ? (ar ? '${seconds ~/ 60} دقيقة' : '${seconds ~/ 60} min')
-        : (ar ? '$seconds ثانية' : '$seconds s');
+        ? countWithUnit(minutes, ar ? 'ar' : 'en',
+            one: 'دقيقة واحدة', two: 'دقيقتان', few: 'دقائق', many: 'دقيقة',
+            singular: 'min', plural: 'min')
+        : countWithUnit(seconds, ar ? 'ar' : 'en',
+            one: 'ثانية واحدة', two: 'ثانيتان', few: 'ثوانٍ', many: 'ثانية',
+            singular: 's', plural: 's');
     return '${_step.dose(ar)} · $time';
   }
 
