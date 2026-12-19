@@ -1,9 +1,13 @@
 import 'dart:async';
+import 'dart:typed_data';
 
+import 'package:audioplayers/audioplayers.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/l10n/arabic.dart';
 import '../../core/l10n/digits.dart';
 import '../../core/state/app_state.dart';
+import '../cues/tone.dart';
 
 /// The interval player: pick the week, and the app counts the run and walk
 /// intervals out loud on screen. Only this app has it.
@@ -28,10 +32,38 @@ class _SignatureSectionState extends State<SignatureSection> {
   bool _running = false;
   int _elapsed = 0;
 
+  final AudioPlayer _player = AudioPlayer();
+  final Map<CueKind, Uint8List> _cues = {};
+  int _lastCueSegment = -1;
+
   @override
   void dispose() {
     _timer?.cancel();
+    _player.dispose();
     super.dispose();
+  }
+
+  Uint8List _cueBytes(CueKind kind) =>
+      _cues.putIfAbsent(kind, () => const ToneSynth().cue(kind));
+
+  Future<void> _playCue(CueKind kind) async {
+    try {
+      await _player.stop();
+      await _player.play(BytesSource(_cueBytes(kind)));
+    } catch (_) {
+      // A cue that cannot play must never stop the session or the clock.
+    }
+  }
+
+  /// Which segment the clock is in, and whether it is a run.
+  int _segmentIndex() {
+    var remaining = _elapsed;
+    final segments = _segments();
+    for (var i = 0; i < segments.length; i++) {
+      if (remaining < segments[i][0]) return i;
+      remaining -= segments[i][0];
+    }
+    return segments.length;
   }
 
   List<List<int>> _segments() {
@@ -71,6 +103,15 @@ class _SignatureSectionState extends State<SignatureSection> {
     return 0;
   }
 
+  void _announce() {
+    final index = _segmentIndex();
+    if (index == _lastCueSegment) return;
+    _lastCueSegment = index;
+    final segments = _segments();
+    if (index >= segments.length) return;
+    _playCue(segments[index][1] == 1 ? CueKind.run : CueKind.walk);
+  }
+
   void _toggle() {
     if (_running) {
       _timer?.cancel();
@@ -78,6 +119,10 @@ class _SignatureSectionState extends State<SignatureSection> {
       return;
     }
     setState(() => _running = true);
+    // The point of the player is that the runner does not have to look: a
+    // change of interval is announced with a beep, a high one to run and a low
+    // double one to walk.
+    _announce();
     _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
       if (!mounted) return;
       setState(() {
@@ -85,8 +130,10 @@ class _SignatureSectionState extends State<SignatureSection> {
         if (_elapsed >= _total) {
           timer.cancel();
           _running = false;
+          _playCue(CueKind.done);
         }
       });
+      _announce();
     });
   }
 
@@ -102,6 +149,13 @@ class _SignatureSectionState extends State<SignatureSection> {
           lang == 'ar' ? 'مشغل الفترات' : 'Interval player',
           style: Theme.of(context).textTheme.titleMedium,
         ),
+        const SizedBox(height: 2),
+        Text(
+          lang == 'ar'
+              ? 'ضع الهاتف في جيبك: التطبيق يصدر نغمة عالية عند الجري ونغمتين منخفضتين عند المشي.'
+              : 'Put the phone in your pocket: a high beep means run, a low double beep means walk.',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
         const SizedBox(height: 8),
         Wrap(
           spacing: 6,
@@ -114,6 +168,7 @@ class _SignatureSectionState extends State<SignatureSection> {
                   _week = i;
                   _elapsed = 0;
                   _running = false;
+                  _lastCueSegment = -1;
                   _timer?.cancel();
                 }),
               ),
@@ -144,7 +199,7 @@ class _SignatureSectionState extends State<SignatureSection> {
               ),
               const SizedBox(height: 4),
               Text(
-                '${lang == 'ar' ? 'من' : 'of'} ${lat(_total ~/ 60)} ${lang == 'ar' ? 'دقيقة' : 'min'}',
+                '${lang == 'ar' ? 'من' : 'of'} ${countWithUnit(_total ~/ 60, lang, one: 'دقيقة واحدة', two: 'دقيقتان', few: 'دقائق', many: 'دقيقة', singular: 'minute', plural: 'minutes')}',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],

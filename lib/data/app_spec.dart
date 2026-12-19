@@ -13,8 +13,9 @@ const AppSpec spec = AppSpec(
   introEn: 'A run-walk plan that starts with more walking than running and ends with thirty minutes of continuous jogging. Three sessions a week, rest days between, and permission to repeat a week.',
   introAr: 'خطة جري ومشي تبدأ بمشي أكثر من الجري وتنتهي بثلاثين دقيقة جري متواصل. ثلاثة تمارين أسبوعياً وأيام راحة بينها وإذن بإعادة أي أسبوع.',
   hasSignature: true,
-  signatureTitleEn: 'Interval player',
-  signatureTitleAr: 'مشغل الفترات',
+  hasSound: false,
+  signatureTitleEn: 'The run, counted for you',
+  signatureTitleAr: 'الجري، معدود لك',
   reportTitleEn: 'Training record',
   reportTitleAr: 'سجل التدريب',
   sections: [
