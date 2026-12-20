@@ -1,4 +1,6 @@
 
+import '../../data/app_spec.dart';
+
 /// UI chrome strings. Content lives in data/content.dart; this file only holds
 /// the labels the screens share. Every key must exist in both languages, and
 /// the content test enforces that.
@@ -8,7 +10,7 @@ const Map<String, Map<String, String>> uiStrings = {
   'arabic': {'en': 'Arabic', 'ar': 'العربية'},
   'home': {'en': 'Home', 'ar': 'الرئيسية'},
   'today': {'en': 'Today', 'ar': 'اليوم'},
-  'programme': {'en': 'Programme', 'ar': 'البرنامج'},
+  'programme': {'en': 'Program', 'ar': 'البرنامج'},
   'log': {'en': 'Log', 'ar': 'السجل'},
   'guide': {'en': 'Guide', 'ar': 'الدليل'},
   'settings': {'en': 'Settings', 'ar': 'الإعدادات'},
@@ -16,6 +18,7 @@ const Map<String, Map<String, String>> uiStrings = {
   'sources': {'en': 'Sources', 'ar': 'المصادر'},
   'disclaimer': {'en': 'Important', 'ar': 'تنبيه مهم'},
   'start_here': {'en': 'Start here', 'ar': 'ابدأ من هنا'},
+
   'your_progress': {'en': 'Your progress', 'ar': 'تقدمك'},
   'example_title': {'en': 'This is an example', 'ar': 'هذا مثال'},
   'example_body': {
@@ -69,6 +72,14 @@ const Map<String, Map<String, String>> uiStrings = {
   'contact': {'en': 'Contact the developer', 'ar': 'تواصل مع المطور'},
   'understood': {'en': 'I understand', 'ar': 'فهمت'},
   'average': {'en': 'average', 'ar': 'المتوسط'},
+  'steps_word': {'en': 'steps', 'ar': 'خطوة'},
+  'pick_date': {'en': 'Set the start date', 'ar': 'حدد تاريخ البداية'},
+
+
+
+
+
+
   'of_word': {'en': 'of', 'ar': 'من'},
   'pro_title': {'en': 'Pro', 'ar': 'برو'},
   'pro_body': {
@@ -112,7 +123,19 @@ const Map<String, Map<String, String>> uiStrings = {
   },
 };
 
+/// The voice of the app comes from the spec, not from a startup call, so a
+/// screen rendered in isolation (a capture, a test) cannot fall back to the
+/// masculine chrome. An app that says ابدئي in a paragraph and ابدأ on the
+/// button reads as two authors.
 String t(String key, String lang) {
+  if (lang == 'ar' && spec.feminine) {
+    // The feminine twins live in the app's spec, not in the shared table: a
+    // table every app carries should hold no register that only two of them use.
+    final local = spec.strings['${key}_f'];
+    if (local != null && local.length > 1 && local[1].isNotEmpty) return local[1];
+    final gendered = uiStrings['${key}_f'];
+    if (gendered != null) return gendered['ar'] ?? key;
+  }
   final row = uiStrings[key];
   if (row == null) return key;
   return row[lang] ?? row['en'] ?? key;
