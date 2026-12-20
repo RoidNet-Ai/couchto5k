@@ -17,7 +17,7 @@ const _genericKeys = {
   'pro_title', 'pro_body', 'pro_no_ads', 'pro_sheet', 'pro_open', 'pro_active',
   'pro_restore', 'pro_unavailable', 'pro_thanks', 'not_now', 'sheet_title',
   'sheet_tile_body', 'sheet_prepared', 'sheet_medicines', 'sheet_record',
-  'sheet_ask', 'sheet_locked_title', 'sheet_locked_body', 'ads_note',
+  'sheet_ask', 'sheet_locked_title', 'sheet_locked_body', 'ads_note', 'items',
 };
 
 void main() {
