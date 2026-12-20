@@ -2,6 +2,17 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../spec.dart';
 
+/// What to call a source on screen. In Arabic an English source title would be
+/// a sentence in another language in the middle of the page, so the Arabic
+/// screens name the body in Arabic when it has a name there, and otherwise say
+/// what it is and show the domain: the link stays checkable either way.
+String sourceLabel(Source source, String lang) {
+  if (lang != 'ar') return source.label;
+  if (source.labelAr.isNotEmpty) return source.labelAr;
+  final host = Uri.tryParse(source.url)?.host ?? '';
+  return host.isEmpty ? 'مصدر رسمي' : 'مصدر رسمي · $host';
+}
+
 class SectionLabel extends StatelessWidget {
   const SectionLabel(this.text, {super.key});
   final String text;
@@ -36,6 +47,10 @@ class Pill extends StatelessWidget {
       ),
       child: Text(
         text,
+        // A pill holding a count with its unit ("27 من 36 خطوة") is longer than
+        // the row it sits in on an Arabic phone; unbounded it pushed the row
+        // 191 px past the edge. It wraps inside its own width instead.
+        softWrap: true,
         style: TextStyle(
           fontSize: 12,
           fontWeight: FontWeight.w700,

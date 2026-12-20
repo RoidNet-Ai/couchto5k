@@ -15,6 +15,7 @@ const AppSpec spec = AppSpec(
   hasSignature: true,
   hasSound: false,
   hasMedicines: false,
+  feminine: false,
   proHeadlineEn: 'No ads, and one page for the runs.',
   proHeadlineAr: 'بلا إعلانات، وصفحة واحدة للجري.',
   sheetIntroEn: 'The runs you completed, the week you are in, and how each one felt.',
