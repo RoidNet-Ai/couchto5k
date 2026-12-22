@@ -37,8 +37,8 @@ const AppSpec spec = AppSpec(
       id: 'how',
       titleEn: 'How the plan works',
       titleAr: 'كيف تعمل الخطة',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The structure is the point: alternating running and walking lets the tendons and the heart adapt at different speeds.',
+      subtitleAr: 'البنية هي الفكرة: تبادل الجري والمشي يسمح للأوتار والقلب بالتأقلم بسرعات مختلفة.',
       items: [
         Item(
           titleEn: 'Three sessions a week, not more',
@@ -88,8 +88,8 @@ const AppSpec spec = AppSpec(
       id: 'pace',
       titleEn: 'Pace and breathing',
       titleAr: 'السرعة والتنفس',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The commonest beginner mistake is running too fast and calling it failure when it cannot be sustained.',
+      subtitleAr: 'أشهر خطأ للمبتدئين الجري بسرعة زائدة ثم اعتباره فشلاً حين لا يمكن الاستمرار.',
       items: [
         Item(
           titleEn: 'Run at talking pace',
@@ -139,8 +139,8 @@ const AppSpec spec = AppSpec(
       id: 'body',
       titleEn: 'The body\'s complaints',
       titleAr: 'شكاوى الجسم',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Soreness is expected; pain that changes how you walk is not.',
+      subtitleAr: 'الوجع متوقع أما الألم الذي يغير مشيتك فلا.',
       items: [
         Item(
           titleEn: 'Shin pain in the first weeks',
@@ -190,8 +190,8 @@ const AppSpec spec = AppSpec(
       id: 'safe',
       titleEn: 'Weather, roads and safety',
       titleAr: 'الطقس والطرق والسلامة',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Where and when you run decides more about whether you keep going than motivation does.',
+      subtitleAr: 'أين ومتى تجري يحدد استمرارك أكثر من الحماسة.',
       items: [
         Item(
           titleEn: 'Run against traffic, on the pavement',
@@ -241,8 +241,8 @@ const AppSpec spec = AppSpec(
       id: 'after',
       titleEn: 'After the ninth week',
       titleAr: 'بعد الأسبوع التاسع',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Finishing is a beginning, and the commonest mistake is stopping entirely.',
+      subtitleAr: 'الإنهاء بداية وأشهر خطأ هو التوقف تماماً.',
       items: [
         Item(
           titleEn: 'Keep three runs a week',
@@ -292,8 +292,8 @@ const AppSpec spec = AppSpec(
       id: 'gear',
       titleEn: 'Shoes and kit',
       titleAr: 'الحذاء والعتاد',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The only equipment that matters is on your feet. Everything else is optional.',
+      subtitleAr: 'المعدات الوحيدة المهمة في قدميك. وما عداها اختياري.',
       items: [
         Item(
           titleEn: 'Get fitted, do not guess your size',
@@ -329,8 +329,8 @@ const AppSpec spec = AppSpec(
       id: 'weather',
       titleEn: 'Heat, cold and the treadmill',
       titleAr: 'الحرارة والبرد والمشاية',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The plan assumes nothing about the weather. The session is the same work whatever the sky is doing.',
+      subtitleAr: 'الخطة لا تفترض شيئاً عن الطقس. الجلسة هي الجهد نفسه أيّاً كان حال السماء.',
       items: [
         Item(
           titleEn: 'Run early or late when it is hot',
@@ -366,8 +366,8 @@ const AppSpec spec = AppSpec(
       id: 'mind',
       titleEn: 'Staying with it',
       titleAr: 'الاستمرار',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Most people who quit do it in week three, when the sessions get real and the novelty is gone. The plan is built for that week.',
+      subtitleAr: 'أكثر من يتوقف يتوقف في الأسبوع الثالث، حين تصبح الجلسات حقيقية ويذهب جديدها. الخطة مبنية لذلك الأسبوع.',
       items: [
         Item(
           titleEn: 'Repeat a week rather than skip it',
@@ -403,8 +403,8 @@ const AppSpec spec = AppSpec(
       id: 'strength',
       titleEn: 'Strength and the rest of the week',
       titleAr: 'القوة وبقية الأسبوع',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Two short strength sessions protect the knees and hips that running loads, and they cost twenty minutes.',
+      subtitleAr: 'جلستان قصيرتان للقوة تحميان الركبتين والوركين اللتين يحمّلهما الجري، وتكلفان عشرين دقيقة.',
       items: [
         Item(
           titleEn: 'Two sessions of six exercises',
@@ -440,8 +440,8 @@ const AppSpec spec = AppSpec(
       id: 'firstrace',
       titleEn: 'The first 5K',
       titleAr: 'أول خمسة كيلومترات',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The plan ends at a distance, not at an event. If you want the event, here is how to arrive at it intact.',
+      subtitleAr: 'تنتهي الخطة عند مسافة لا عند سباق. إن أردت السباق فهذه طريقة الوصول إليه سليماً.',
       items: [
         Item(
           titleEn: 'Start behind people slower than you think',
