@@ -9,6 +9,14 @@ Copy is final for both stores. Nothing here is uploaded: the repo only holds the
 - Play short description (67 chars): Nine weeks, three runs a week, with pace, form and injury guidance.
 - Keywords: c25k, running for beginners, 5k training plan, start running
 
+  The registered term "Couch to 5K" is deliberately absent from the keywords, in English
+  and in the name: it is a mark on the US App Store and Apple can act on it there as
+  readily as on a name. The Arabic keyword list keeps "من الأريكة إلى خمسة كيلومترات",
+  which is a description of the plan in a language where the mark is not registered, and
+  the phrase an Arabic speaker actually searches for. If a complaint ever arrives about
+  it, the first response is to drop the phrase - do not "fix" the difference the other
+  way by putting the English mark back.
+
 Full description:
 
 Run 5K: Nine-Week Plan is a run-walk programme that starts with more walking than running and ends with thirty minutes of continuous jogging.
