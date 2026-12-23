@@ -1,17 +1,17 @@
-# Store copy: Couch to 5K Plan
+# Store copy: Run 5K: Nine-Week Plan
 
 Copy is final for both stores. Nothing here is uploaded: the repo only holds the text.
 
 ## English
 
-- App name (16 chars): Couch to 5K Plan
+- App name (22 chars): Run 5K: Nine-Week Plan
 - App Store subtitle (29 chars): Nine weeks to five kilometres
 - Play short description (67 chars): Nine weeks, three runs a week, with pace, form and injury guidance.
 - Keywords: couch to 5k, c25k, running for beginners, 5k training plan, start running
 
 Full description:
 
-Couch to 5K Plan is a nine-week run-walk programme that starts with more walking than running and ends with thirty minutes of continuous jogging.
+Run 5K: Nine-Week Plan is a run-walk programme that starts with more walking than running and ends with thirty minutes of continuous jogging.
 
 The structure is the method: three sessions a week, walk breaks throughout until week seven, and a five-minute warm-up walk before every session. If a week is too hard, you repeat it. The calendar is not the coach.
 
@@ -29,14 +29,14 @@ This is a general training plan and a record, not a medical device.
 
 ## Arabic
 
-- App name (22 chars): من الأريكة إلى خمسة كم
+- App name (26 chars): اجرِ 5 كم: خطة تسعة أسابيع
 - App Store subtitle (23 chars): تسعة أسابيع إلى خمسة كم
 - Play short description (68 chars): تسعة أسابيع وثلاثة تمارين أسبوعياً مع إرشاد السرعة والشكل والإصابات.
 - Keywords: من الأريكة إلى خمسة كيلومترات, خطة جري للمبتدئين, تمارين جري, بدء الجري, برنامج خمسة كيلومترات
 
 Full description:
 
-خطة من الأريكة إلى خمسة كيلومترات برنامج تسعة أسابيع من الجري والمشي يبدأ بمشي أكثر من الجري وينتهي بثلاثين دقيقة جري متواصل.
+اجرِ 5 كم: خطة تسعة أسابيع برنامج جري ومشي يبدأ بمشي أكثر من الجري وينتهي بثلاثين دقيقة جري متواصل.
 
 البنية هي الطريقة: ثلاثة تمارين أسبوعياً وفترات مشي حتى الأسبوع السابع ومشي إحماء خمس دقائق قبل كل جلسة. وإن كان الأسبوع صعباً تعيده. التقويم ليس المدرب.
 

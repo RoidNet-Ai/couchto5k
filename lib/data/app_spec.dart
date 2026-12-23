@@ -5,8 +5,8 @@ import '../spec.dart';
 const AppSpec spec = AppSpec(
   id: 'couchto5k',
   packageId: 'com.roidnet.couchto5k',
-  nameEn: 'Couch to 5K Plan',
-  nameAr: 'خطة من الأريكة إلى خمسة كيلومترات',
+  nameEn: 'Run 5K: Nine-Week Plan',
+  nameAr: 'اجرِ 5 كم: خطة تسعة أسابيع',
   taglineEn: 'Nine weeks, three runs a week, walk when you need to',
   taglineAr: 'تسعة أسابيع وثلاثة تمارين أسبوعياً وامشِ حين تحتاج',
   seedColor: Color(0xFF2F6E9E),

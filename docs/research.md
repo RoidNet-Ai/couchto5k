@@ -1,4 +1,4 @@
-# Research: Couch to 5K Plan
+# Research: Run 5K: Nine-Week Plan
 
 Numbers read on 18 December 2026. Keyword volumes come from Google Ads through keywords.roidnet.com (US, English) and the Arabic set from the Saudi location; install, rating and review figures come from the live Google Play listing for each app named. App-store search volume and per-app revenue are not public, so none are estimated here.
 

@@ -4,8 +4,8 @@ class AppConfig {
 
   static const String packageName = 'com.roidnet.couchto5k';
   static const String packageSuffix = 'couchto5k';
-  static const String appNameEn = 'Couch to 5K Plan';
-  static const String appNameAr = 'خطة من الأريكة إلى خمسة كيلومترات';
+  static const String appNameEn = 'Run 5K: Nine-Week Plan';
+  static const String appNameAr = 'اجرِ 5 كم: خطة تسعة أسابيع';
   static const String developerName = 'RoidNet';
 
   /// Health and wellbeing app: the disclaimer is on the About screen and in
