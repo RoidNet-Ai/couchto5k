@@ -7,7 +7,7 @@ Copy is final for both stores. Nothing here is uploaded: the repo only holds the
 - App name (22 chars): Run 5K: Nine-Week Plan
 - App Store subtitle (29 chars): Nine weeks to five kilometres
 - Play short description (67 chars): Nine weeks, three runs a week, with pace, form and injury guidance.
-- Keywords: couch to 5k, c25k, running for beginners, 5k training plan, start running
+- Keywords: c25k, running for beginners, 5k training plan, start running
 
 Full description:
 
